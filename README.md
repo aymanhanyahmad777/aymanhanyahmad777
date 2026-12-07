@@ -6,6 +6,19 @@
 
 I design and develop browser-based products that connect visual interaction, 3D experiences and practical learning.
 
+## Languages & technology
+
+![HTML5](assets/tech/html.svg) ![CSS3](assets/tech/css.svg) ![JavaScript](assets/tech/javascript.svg) ![Node.js](assets/tech/node.svg) ![Three.js](assets/tech/three.svg) ![WebGL](assets/tech/webgl.svg)
+
+| What I build | Stack used in PHANTOM AR STUDIO |
+|---|---|
+| Responsive web interfaces | HTML5 · CSS3 · JavaScript |
+| Interactive 3D and WebAR | Three.js · WebGL · A-Frame · AR.js |
+| Development and validation | Node.js · esbuild · automated tests |
+| Design-to-code workflows | CodeMirror · Prettier · ZIP/PDF export |
+
+**Supporting formats:** JSON for project data, SVG for vector graphics, Markdown for documentation and YAML for GitHub Actions. These are distinguished from programming languages.
+
 ## Featured project — PHANTOM AR STUDIO
 
 A no-code WebAR workspace for marker creation, interactive geometry, furniture import, material exploration and independent student website export.
