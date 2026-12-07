@@ -23,4 +23,4 @@ A no-code WebAR workspace for marker creation, interactive geometry, furniture i
 
 Make the interaction understandable, keep assumptions visible, and let the user take away something useful.
 
-The PHANTOM AR STUDIO source is maintained privately. This profile showcases the product without distributing its source archive.
+[Browse the source and documentation](https://github.com/aymanhanyahmad-lang/phantom-ar-studio).
