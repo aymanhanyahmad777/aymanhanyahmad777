@@ -12,7 +12,7 @@ A no-code WebAR workspace for marker creation, interactive geometry, furniture i
 
 **Built with:** JavaScript · HTML · CSS · Three.js · A-Frame · AR.js · Node.js
 
-[Explore the live builder](https://phantom-ar-studio-2027.zidjdhd6d.chatgpt.site/)
+[Explore the live builder](https://aymanhanyahmad777.github.io/phantom-ar-studio/)
 
 ### What I focus on
 
@@ -25,4 +25,4 @@ A no-code WebAR workspace for marker creation, interactive geometry, furniture i
 
 Make the interaction understandable, keep assumptions visible, and let the user take away something useful.
 
-[Read the project case study](https://github.com/aymanhanyahmad-lang/phantom-ar-studio/blob/main/docs/PORTFOLIO.md) · [Browse the source and documentation](https://github.com/aymanhanyahmad-lang/phantom-ar-studio).
+[Read the project case study](https://github.com/aymanhanyahmad777/phantom-ar-studio/blob/main/docs/PORTFOLIO.md) · [Browse the source and documentation](https://github.com/aymanhanyahmad777/phantom-ar-studio).
