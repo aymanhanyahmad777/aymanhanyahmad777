@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/profile-banner.svg" alt="Ayman Hani Ahmad — Interactive Web and AR" width="100%"></p>
+
 # Ayman Hani Ahmad
 
 ### Building thoughtful web experiences and educational AR tools.
@@ -23,4 +25,4 @@ A no-code WebAR workspace for marker creation, interactive geometry, furniture i
 
 Make the interaction understandable, keep assumptions visible, and let the user take away something useful.
 
-[Browse the source and documentation](https://github.com/aymanhanyahmad-lang/phantom-ar-studio).
+[Read the project case study](https://github.com/aymanhanyahmad-lang/phantom-ar-studio/blob/main/docs/PORTFOLIO.md) · [Browse the source and documentation](https://github.com/aymanhanyahmad-lang/phantom-ar-studio).
