@@ -8,6 +8,14 @@ I design and develop browser-based products that connect visual interaction, 3D 
 
 ## Languages & technology
 
+### Additional languages
+
+![C++](assets/tech/cpp.svg) ![C#](assets/tech/csharp.svg) ![SQL](assets/tech/sql.svg)
+
+C++ · C# · SQL
+
+### Web & 3D project stack
+
 ![HTML5](assets/tech/html.svg) ![CSS3](assets/tech/css.svg) ![JavaScript](assets/tech/javascript.svg) ![Node.js](assets/tech/node.svg) ![Three.js](assets/tech/three.svg) ![WebGL](assets/tech/webgl.svg)
 
 | What I build | Stack used in PHANTOM AR STUDIO |
